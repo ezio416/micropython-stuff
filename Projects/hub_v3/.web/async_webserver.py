@@ -8,8 +8,8 @@ import uasyncio as asyncio
 led = Pin(15, Pin.OUT)
 onboard = Pin('LED', Pin.OUT)
 
-ssid = 'CruzFamily'
-password = 'Peaches05'
+ssid = ''
+password = ''
 
 html = '''<!DOCTYPE html>
 <html>
